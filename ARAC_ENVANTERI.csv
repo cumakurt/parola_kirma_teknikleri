@@ -1,0 +1,310 @@
+bolum,arac,amac,baglanti
+kullanilan,1Password 2john,1Password kasası hash'ini John biçimine çevirir,https://github.com/openwall/john/blob/bleeding-jumbo/run/1password2john.py
+kullanilan,7-Zip 2john,7-Zip arşivi hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/7z2john.pl
+kullanilan,AADInternals,"Entra ID/AD token, PRT ve tenant keşfi",https://github.com/Gerenios/AADInternals
+kullanilan,ADB,Android hata ayıklama köprüsü; yedek ve uygulama verisi erişimi,https://developer.android.com/tools/adb
+kullanilan,Aircrack-ng,WEP/WPA el sıkışması kırma,https://www.aircrack-ng.org/
+kullanilan,Airdecap-ng,Yakalanan Wi-Fi trafiğini PSK ile çözer,https://www.aircrack-ng.org/
+kullanilan,Aireplay-ng,"Deauth, ARP replay ve enjeksiyon",https://www.aircrack-ng.org/
+kullanilan,Airgeddon,Wi-Fi saldırılarını menüden yürüten çerçeve,https://github.com/v1s1t0r1sh3r3/airgeddon
+kullanilan,Airmon-ng,Arayüzü monitor mode'a alır,https://www.aircrack-ng.org/
+kullanilan,Airodump-ng,Kablosuz keşif ve paket yakalama,https://www.aircrack-ng.org/
+kullanilan,Amass,Alt alan adı ve varlık keşfi,https://github.com/owasp-amass/amass
+kullanilan,APKTool,APK dosyalarını çözer ve yeniden paketler,https://apktool.org/
+kullanilan,Arpspoof (dsniff),ARP zehirleme ile trafiği araya alır,https://github.com/dugsong/dsniff
+kullanilan,Asleap,MSCHAPv2/LEAP yanıtını çevrimdışı dener,https://github.com/joswr1ght/asleap
+kullanilan,Autopsy,Disk görüntüsünde adli analiz,https://www.autopsy.com/
+kullanilan,awk,Metin/alan işleme; sızıntı kümesinde kalıp sayımı,https://www.gnu.org/software/gawk/
+kullanilan,AWS CLI,"Bulut kimliği, STS ve IAM sorguları",https://aws.amazon.com/cli/
+kullanilan,Azure CLI (az),Entra/Azure kimlik ve kaynak sorgusu,https://learn.microsoft.com/cli/azure/
+kullanilan,base64,Base64 kodlama/çözme,https://www.gnu.org/software/coreutils/
+kullanilan,Bettercap,"ARP/DNS spoof, HTTP yakalama ve Wi-Fi MITM",https://www.bettercap.org/
+kullanilan,Bitlocker2hashcat,BitLocker hash'ini hashcat 22100 biçimine çevirir,https://github.com/hashcat/hashcat/blob/master/tools/bitlocker2hashcat.py
+kullanilan,Bitlocker2john,BitLocker kurtarma parolası/parola hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/bitlocker2john.py
+kullanilan,Bitwarden2john,Bitwarden kasa hash'ini çıkarır (John),https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,BloodHound,AD saldırı yollarını grafik olarak analiz eder,https://github.com/SpecterOps/BloodHound
+kullanilan,Bully,WPS PIN denemesi (reaver alternatifi),https://github.com/aanarchyy/bully
+kullanilan,Burp Suite,Web uygulaması test proxy'si,https://portswigger.net/burp
+kullanilan,Censys,İnternet varlığı ve sertifika araması,https://censys.com/
+kullanilan,Certipy,"AD CS keşfi, ESC aileleri ve sertifika talebi",https://github.com/ly4k/Certipy
+kullanilan,CeWL,Hedef siteden kelime listesi üretir,https://github.com/digininja/CeWL
+kullanilan,Chainbreaker,macOS Keychain veritabanını çözer,https://github.com/n0fate/chainbreaker
+kullanilan,cmdkey,Windows kayıtlı kimlik bilgilerini listeler/ekler,https://learn.microsoft.com/windows-server/administration/windows-commands/cmdkey
+kullanilan,Coercer,Windows kimlik doğrulama zorlama (coercion),https://github.com/p0dalirius/Coercer
+kullanilan,Combinator,İki kelime listesini çaprazlar,https://github.com/hashcat/hashcat-utils
+kullanilan,crt.sh,Sertifika şeffaflık kayıtlarında alt alan adı arar,https://crt.sh/
+kullanilan,Crunch,Desen tabanlı kelime listesi üretir,https://sourceforge.net/projects/crunch-wordlist/
+kullanilan,Cryptsetup,LUKS başlığını inceler ve yedekler,https://gitlab.com/cryptsetup/cryptsetup
+kullanilan,CUPP,Kişi profiline özgü kelime listesi üretir,https://github.com/Mebus/cupp
+kullanilan,curl,"HTTP istekleri, API ve k-anonymity sorguları",https://curl.se/
+kullanilan,CyberChef,"Kodlama, hash ve şifre çözme atölyesi",https://gchq.github.io/CyberChef/
+kullanilan,DC3dd,Adli bütünlük için dd varyantı,https://sourceforge.net/projects/dc3dd/
+kullanilan,dd,Disk/birim görüntüsü alır,https://www.gnu.org/software/coreutils/
+kullanilan,DeepSound,Ses dosyası steganografisi,http://jpinsoft.net/deepsound/
+kullanilan,DFS Coerce,DFSR üzerinden kimlik doğrulama zorlama,https://github.com/Wh04m1001/DFSCoerce
+kullanilan,Dislocker,Linux'ta BitLocker birimini bağlar,https://github.com/Aorimn/dislocker
+kullanilan,dnsx,DNS sorgu ve çözümleme aracı,https://github.com/projectdiscovery/dnsx
+kullanilan,Docker,Konteyner imajı ve çalışma zamanı incelemesi,https://www.docker.com/
+kullanilan,dsregcmd,Windows/Entra cihaz kayıt durumunu gösterir,https://learn.microsoft.com/entra/identity/devices/
+kullanilan,EAPHammer,Rogue 802.1X/AP ve kimlik bilgisi yakalama,https://github.com/s0lst1c3/eaphammer
+kullanilan,etcdctl,Kubernetes etcd anahtar-değer deposu istemcisi,https://github.com/etcd-io/etcd
+kullanilan,Ettercap,LAN ortadaki adam saldırı takımı,https://www.ettercap-project.org/
+kullanilan,Evilginx2,Gerçek zamanlı AiTM kimlik avı proxy'si,https://github.com/kgretzky/evilginx2
+kullanilan,ExifTool,Dosya üst verisi ve gömülü bilgi okur,https://exiftool.org/
+kullanilan,FFuf,Web dizin ve parametre bulanıklama,https://github.com/ffuf/ffuf
+kullanilan,Firefox Decrypt,Firefox profilinden kayıtlı parolaları çıkarır,https://github.com/unode/firefox_decrypt
+kullanilan,Fluxion,Evil twin ve captive portal akışı,https://github.com/FluxionNetwork/fluxion
+kullanilan,Frida,Çalışan uygulamada dinamik enstrümantasyon,https://frida.re/
+kullanilan,gcloud,Google Cloud kimlik ve kaynak sorgusu,https://cloud.google.com/sdk
+kullanilan,Git,Sürüm geçmişi ve rev-list ile sır taraması,https://git-scm.com/
+kullanilan,Gitleaks,Depo ve dosyalarda sır taraması,https://github.com/gitleaks/gitleaks
+kullanilan,"GNU Coreutils (head, tail, sort, cut, tee, sleep)","Çıktıyı bölme, sıralama, sayma ve boru hattı yardımcıları",https://www.gnu.org/software/coreutils/
+kullanilan,Gobuster,"Dizin, DNS ve vhost keşfi",https://github.com/OJ/gobuster
+kullanilan,Gophish,Kimlik avı kampanya yönetimi,https://github.com/gophish/gophish
+kullanilan,GPG,"Şifreleme, imza ve kanıt arşivi",https://gnupg.org/
+kullanilan,gpg2john,GPG özel anahtar hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,grep,Desen arama ve günlük filtresi,https://www.gnu.org/software/grep/
+kullanilan,HackRF,Yazılım tanımlı radyo ile RF yakalama,https://greatscottgadgets.com/hackrf/
+kullanilan,Hashcat,GPU/CPU ile çevrimdışı parola kırma,https://hashcat.net/hashcat/
+kullanilan,Hashcat-utils,"combinator, cap2hccapx ve yardımcı filtreler",https://github.com/hashcat/hashcat-utils
+kullanilan,HashID,Hash biçimi için algoritma adayları listeler,https://github.com/psypanda/hashID
+kullanilan,hashpump,Hash length-extension saldırısı (arşivlenmiş kaynak),https://web.archive.org/web/20210225041755/https://github.com/bwall/HashPump
+kullanilan,Hashtopolis,Dağıtık kırma işlerini yönetir,https://github.com/hashtopolis/server
+kullanilan,hccapx2john,hcxpcapng/hccapx dosyasını John biçimine çevirir,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,hcxdumptool,PMKID/EAPOL yakalama,https://github.com/ZerBea/hcxdumptool
+kullanilan,hcxhashtool,22000 hash dosyasını filtreler ve dönüştürür,https://github.com/ZerBea/hcxtools
+kullanilan,hcxpcapngtool,pcapng'yi hashcat 22000/John biçimine çevirir,https://github.com/ZerBea/hcxtools
+kullanilan,hcxpsktool,Hedefe özgü WPA PSK adayları üretir,https://github.com/ZerBea/hcxtools
+kullanilan,Holehe,E-posta adresinin kayıtlı olduğu servisleri bulur,https://github.com/megadose/holehe
+kullanilan,Hostapd,Yazılımsal erişim noktası ve RADIUS istemcisi,https://w1.fi/hostapd/
+kullanilan,hostapd-mana,Rogue AP ve EAP kimlik bilgisi yakalama,https://github.com/sensepost/hostapd-mana
+kullanilan,htpasswd,bcrypt/APR1 parola kaydı üretir (test),https://httpd.apache.org/docs/current/programs/htpasswd.html
+kullanilan,httpx,HTTP servis keşfi ve parmak izi,https://github.com/projectdiscovery/httpx
+kullanilan,Hydra,Çevrimiçi parola deneme aracı,https://github.com/vanhauser-thc/thc-hydra
+kullanilan,iconv,Karakter kodlaması dönüşümü (Türkçe -> ASCII),https://www.gnu.org/software/libiconv/
+kullanilan,IKE-scan,IPsec keşfi ve aggressive-mode PSK yakalama,https://github.com/royhills/ike-scan
+kullanilan,Impacket,"AD/Kerberos/SMB araçları: secretsdump, ntlmrelayx, GetUserSPNs, GetNPUsers",https://github.com/fortra/impacket
+kullanilan,"Info-ZIP (unzip, zipinfo)",ZIP içeriğini listeler/açar,https://infozip.sourceforge.net/
+kullanilan,iTunes Backup 2john,iOS yedek hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/itunes_backup2john.pl
+kullanilan,John the Ripper (jumbo),Çevrimdışı parola kırma ve 2john ekosistemi,https://www.openwall.com/john/
+kullanilan,jq,JSON ayrıştırma ve rapor alanlarını seçme,https://jqlang.github.io/jq/
+kullanilan,jwt_tool,"JWT analizi, manipülasyonu ve testi",https://github.com/ticarpi/jwt_tool
+kullanilan,KeePass2john,KeePass KDBX hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,KeePassXC,Açık kaynak parola kasası (test hedefi),https://keepassxc.org/
+kullanilan,Kerbrute,Kerberos kullanıcı numaralandırma ve spraying,https://github.com/ropnop/kerbrute
+kullanilan,Kismet,"Kablosuz keşif, yakalama ve WIDS",https://www.kismetwireless.net/
+kullanilan,kubectl,Kubernetes API istemcisi,https://kubernetes.io/docs/tasks/tools/
+kullanilan,kube-bench,Kubernetes CIS sertleştirme denetimi,https://github.com/aquasecurity/kube-bench
+kullanilan,KWallet,KDE cüzdanı; Linux tarayıcı anahtarı,https://invent.kde.org/plasma/kwallet
+kullanilan,LAPSToolkit,LAPS parola erişimini denetler,https://github.com/leoloobeek/LAPSToolkit
+kullanilan,libimobiledevice,iOS yedek ve cihaz erişimi (idevicebackup2),https://libimobiledevice.org/
+kullanilan,LibreOffice2john,ODF/LibreOffice belgesi hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/libreoffice2john.py
+kullanilan,Luks2hashcat,LUKS hash'ini hashcat 34100/29511 biçimine çevirir,https://github.com/hashcat/hashcat/blob/master/tools/luks2hashcat.py
+kullanilan,Luks2john,LUKS hash'ini John biçimine çevirir,https://github.com/openwall/john/blob/bleeding-jumbo/run/luks2john.py
+kullanilan,MailSniper,Exchange/OWA keşfi ve parola püskürtme,https://github.com/dafthack/MailSniper
+kullanilan,Maskprocessor,Maske tabanlı aday üretir,https://github.com/hashcat/maskprocessor
+kullanilan,Masscan,Yüksek hızlı port taraması,https://github.com/robertdavidgraham/masscan
+kullanilan,MDK4,Wi-Fi deauth/beacon flood testleri,https://github.com/aircrack-ng/mdk4
+kullanilan,Medusa,Paralel çevrimiçi kimlik denemesi,https://github.com/jmk-foofus/medusa
+kullanilan,Mentalist,Görsel kelime listesi üretim aracı,https://github.com/sc0tfree/mentalist
+kullanilan,Metasploit,İstismar çerçevesi ve yardımcı modüller (IPMI vb.),https://www.metasploit.com/
+kullanilan,Mimikatz,Windows bellek ve DPAPI kimlik çıkarma,https://github.com/gentilkiwi/mimikatz
+kullanilan,mitm6,DHCPv6/WPAD ile MITM ve relay,https://github.com/dirkjanm/mitm6
+kullanilan,mitmproxy,HTTPS trafiğini yakalama ve değiştirme,https://mitmproxy.org/
+kullanilan,MobSF,Mobil uygulama güvenlik analizi,https://github.com/MobSF/Mobile-Security-Framework-MobSF
+kullanilan,Modlishka,Ters proxy tabanlı kimlik avı,https://github.com/drk1wi/Modlishka
+kullanilan,mstsc,Windows Uzak Masaüstü istemcisi,https://learn.microsoft.com/windows-server/remote/remote-desktop-services/
+kullanilan,MySQL client,Veritabanı kullanıcı ve hash sorgusu,https://dev.mysql.com/downloads/
+kullanilan,Naabu,Hızlı port keşfi,https://github.com/projectdiscovery/naabu
+kullanilan,Name-That-Hash,Hash türü tahmini,https://github.com/bee-san/Name-That-Hash
+kullanilan,Ncrack,Ağ kimlik doğrulaması için brute force,https://nmap.org/ncrack/
+kullanilan,NetExec (nxc),SMB/LDAP/WinRM üzerinde AD işlemleri,https://github.com/Pennyw0rth/NetExec
+kullanilan,Nmap,"Port, servis ve NSE betik keşfi",https://nmap.org/
+kullanilan,nmcli,NetworkManager ile ağ/Wi-Fi profili yönetimi,https://networkmanager.dev/docs/api/latest/nmcli.html
+kullanilan,ntlmrelayx,NTLM relay dinleyicisi (Impacket),https://github.com/fortra/impacket
+kullanilan,Nuclei,Şablon tabanlı zafiyet taraması,https://github.com/projectdiscovery/nuclei
+kullanilan,NVIDIA-smi,GPU kapasitesi ve güç tüketimi izleme,https://www.nvidia.com/
+kullanilan,Oathtool,TOTP/HOTP kodlarını üretir ve doğrular,https://www.nongnu.org/oath-toolkit/
+kullanilan,Office2john,Office belgesi hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/office2john.py
+kullanilan,"OpenSSH (ssh-add, ssh-keygen)","SSH anahtarı, ajan ve sertifika işlemleri",https://www.openssh.com/
+kullanilan,OpenSSL,"Hash, şifreleme ve sertifika işlemleri",https://www.openssl.org/
+kullanilan,OpenVPN,VPN tüneli ve istemci profili,https://openvpn.net/community/
+kullanilan,PACK,Kelime listesi istatistiği ve kural üretimi,https://github.com/iphelix/pack
+kullanilan,Pacu,AWS ortamında yetki keşfi ve istismar,https://github.com/RhinoSecurityLabs/pacu
+kullanilan,Patator,Modüler çevrimiçi kimlik denemesi,https://github.com/lanjelot/patator
+kullanilan,pcap2john,Wi-Fi pcap dosyasını John biçimine çevirir,https://github.com/openwall/john/blob/bleeding-jumbo/run/pcap2john.py
+kullanilan,PCILeech,DMA ile bellek erişimi,https://github.com/ufrisk/pcileech
+kullanilan,pdf2john,PDF hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/pdf2john.pl
+kullanilan,PDFCrack,PDF parolası kurtarma,https://sourceforge.net/projects/pdfcrack/
+kullanilan,Pem2john,PEM özel anahtar hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/pem2john.py
+kullanilan,PetitPotam,EFSRPC ile kimlik doğrulama zorlama,https://github.com/topotam/PetitPotam
+kullanilan,Pixiewps,WPS Pixie Dust saldırısı,https://github.com/wiire-a/pixiewps
+kullanilan,plutil,macOS plist dosyalarını okur/dönüştürür,https://ss64.com/mac/plutil.html
+kullanilan,Poppler (pdfinfo),PDF üst verisi ve şifreleme durumu,https://poppler.freedesktop.org/
+kullanilan,pp64 (princeprocessor),PRINCE zincirleriyle aday üretir,https://github.com/hashcat/princeprocessor
+kullanilan,Proxmark3,RFID/NFC kart okuma ve klonlama testi,https://github.com/RfidResearchGroup/proxmark3
+kullanilan,proxychains-ng,TCP bağlantılarını SOCKS üzerinden yönlendirir,https://github.com/rofl0r/proxychains-ng
+kullanilan,psk-crack,IKE aggressive-mode PSK dener,https://github.com/royhills/ike-scan
+kullanilan,putty2john,PuTTY özel anahtar hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,pydictor,Kelime listesi ve kural üretimi,https://github.com/LandGrey/pydictor
+kullanilan,pypykatz,Python ile LSASS/Mimikatz muadili,https://github.com/skelsec/pypykatz
+kullanilan,Python 3,"Dönüştürme, normalizasyon ve otomasyon betikleri",https://www.python.org/
+kullanilan,pyWhisker,Shadow Credentials saldırısı,https://github.com/ShutdownRepo/pyWhisker
+kullanilan,QPDF,PDF şifreleme ve izinlerini inceler,https://qpdf.sourceforge.io/
+kullanilan,rar2john,RAR arşivi hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,Reaver,WPS PIN denemesi,https://github.com/t6x/reaver-wps-fork-t6x
+kullanilan,Responder,LLMNR/NBT-NS/mDNS zehirleme ve hash yakalama,https://github.com/lgandx/Responder
+kullanilan,ROADtools,Entra ID/AD Graph keşfi,https://github.com/dirkjanm/ROADtools
+kullanilan,RockYou (Kali wordlist),Sızıntı kökenli referans kelime listesi,https://www.kali.org/tools/wordlists/
+kullanilan,rpcclient,SMB/RPC üzerinden kullanıcı ve politika sorgusu,https://www.samba.org/
+kullanilan,rpcdump,RPC uç noktalarını listeler,https://github.com/fortra/impacket
+kullanilan,Rubeus,Kerberos bileti ve roasting işlemleri,https://github.com/GhostPack/Rubeus
+kullanilan,Scapy,Paket üretimi ve analizi,https://scapy.net/
+kullanilan,scutil,macOS ağ ve sistem yapılandırması sorgusu,https://ss64.com/mac/scutil.html
+kullanilan,secretsdump,SAM/LSA/NTDS'ten hash çıkarır,https://github.com/fortra/impacket
+kullanilan,secret-tool,libsecret/GNOME Keyring sorgusu,https://gitlab.gnome.org/GNOME/libsecret
+kullanilan,Security (macOS),Keychain komut satırı erişimi,https://ss64.com/mac/security.html
+kullanilan,sed,Metin dönüştürme ve temizleme,https://www.gnu.org/software/sed/
+kullanilan,SharpDPAPI,Windows DPAPI sırlarını çıkarır,https://github.com/GhostPack/SharpDPAPI
+kullanilan,SharpHound,BloodHound veri toplayıcısı,https://github.com/SpecterOps/SharpHound
+kullanilan,Sherlock,Kullanıcı adı OSINT araması,https://github.com/sherlock-project/sherlock
+kullanilan,Shodan,İnternete açık servis araması,https://www.shodan.io/
+kullanilan,Sigma,Tespit kurallarını farklı SIEM dillerine çevirir,https://github.com/SigmaHQ/sigma
+kullanilan,smbclient,SMB paylaşımı ve oturum testi,https://www.samba.org/
+kullanilan,SpoolSample (PrinterBug),Yazıcı birimi üzerinden kimlik doğrulama zorlama,https://github.com/leechristensen/SpoolSample
+kullanilan,sqlmap,SQL enjeksiyonu keşfi ve veri çekme,https://sqlmap.org/
+kullanilan,SQL*Plus,Oracle kullanıcı ve parola hash'i sorgusu,https://www.oracle.com/database/technologies/instant-client.html
+kullanilan,ssh2john,SSH özel anahtar hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/ssh2john.py
+kullanilan,Statsgen,Kelime listesi istatistiği (PACK bileşeni),https://github.com/iphelix/pack
+kullanilan,Steghide,Veri gizleme/çıkarma,https://steghide.sourceforge.net/
+kullanilan,strings (binutils),İkili dosyalarda okunabilir dizeleri çıkarır,https://www.gnu.org/software/binutils/
+kullanilan,StrongSwan,IPsec/IKEv2 sunucu ve istemcisi,https://www.strongswan.org/
+kullanilan,Subfinder,Pasif alt alan adı keşfi,https://github.com/projectdiscovery/subfinder
+kullanilan,Swaks,SMTP testi ve kimlik doğrulama denemesi,https://github.com/jetmore/swaks
+kullanilan,tar,Arşivleme ve kanıt paketleme,https://www.gnu.org/software/tar/
+kullanilan,tcpdump,Paket yakalama,https://www.tcpdump.org/
+kullanilan,telnet,Legacy düz metin uzak oturum testi,https://www.gnu.org/software/inetutils/
+kullanilan,theHarvester,"E-posta, alt alan adı ve varlık toplama",https://github.com/laramies/theHarvester
+kullanilan,Trivy,Konteyner ve bağımlılık zafiyet/sır taraması,https://github.com/aquasecurity/trivy
+kullanilan,truecrypt2john,TrueCrypt/VeraCrypt hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/truecrypt2john.py
+kullanilan,TruffleHog,Depo ve dosyalarda sır taraması,https://github.com/trufflesecurity/trufflehog
+kullanilan,tscon,RDP oturumunu başka oturuma bağlar,https://learn.microsoft.com/windows-server/administration/windows-commands/tscon
+kullanilan,tshark,Wireshark komut satırı analizi,https://www.wireshark.org/
+kullanilan,Ubertooth,Bluetooth keşfi ve sniffing,https://github.com/greatscottgadgets/ubertooth
+kullanilan,unshadow,passwd ve shadow dosyalarını birleştirir,https://www.openwall.com/john/
+kullanilan,urlscan.io,URL ve sayfa davranışı analizi,https://urlscan.io/
+kullanilan,Vault,Sır kasası; unseal ve break-glass testi,https://developer.hashicorp.com/vault
+kullanilan,VeraCrypt,Disk/konteyner şifrelemesi (test hedefi),https://www.veracrypt.fr/
+kullanilan,vncpcap2john,VNC oturum yakalamasından hash çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+kullanilan,Volatility 3,Bellek görüntüsü adli analizi,https://github.com/volatilityfoundation/volatility3
+kullanilan,wash,WPS etkin erişim noktalarını bulur,https://github.com/t6x/reaver-wps-fork-t6x
+kullanilan,WiFiAngel,Wi-Fi iş akışını TUI üzerinden yürütür; oturum manifesti ve HTML rapor üretir,https://github.com/cumakurt/wifiangel
+kullanilan,Wifiphisher,Evil twin ve captive portal,https://github.com/wifiphisher/wifiphisher
+kullanilan,wifipumpkin3,Rogue AP ve proxy çerçevesi,https://github.com/P0cL4bs/wifipumpkin3
+kullanilan,Wifite2,Wi-Fi saldırılarını otomatikleştirir,https://github.com/derv82/wifite2
+kullanilan,WireGuard,Modern VPN tüneli,https://www.wireguard.com/
+kullanilan,Wireshark,Paket düzeyinde protokol analizi,https://www.wireshark.org/
+kullanilan,wpa_supplicant,802.1X istemci davranışı ve test,https://w1.fi/wpa_supplicant/
+kullanilan,wpa_sycophant,Kurumsal Wi-Fi'da EAP relay,https://github.com/sensepost/wpa_sycophant
+kullanilan,xfreerdp,RDP istemcisi; NLA ve pass-the-hash testi,https://github.com/FreeRDP/FreeRDP
+kullanilan,xmllint,XML ve SAML assertion doğrulama,https://gitlab.gnome.org/GNOME/libxml2
+kullanilan,xortool,XOR şifrelemede anahtar analizi,https://github.com/hellman/xortool
+kullanilan,Yersinia,Katman 2 protokol saldırıları,https://github.com/tomac/yersinia
+kullanilan,zip2john,ZIP arşivi hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+bilinen,AdFind,AD nesne ve izin keşfi (LDAP sorguları),https://www.joeware.net/freetools/tools/adfind/
+bilinen,adidnsdump,AD DNS kayıtlarını döker,https://github.com/dirkjanm/adidnsdump
+bilinen,androguard,Android uygulama statik analizi,https://github.com/androguard/androguard
+bilinen,AzureHound,Entra/Azure saldırı yolu toplayıcısı,https://github.com/SpecterOps/AzureHound
+bilinen,BeEF,Tarayıcı istismar çerçevesi,https://github.com/beefproject/beef
+bilinen,Bitwarden CLI,Bitwarden kasasına komut satırı erişimi,https://bitwarden.com/help/cli/
+bilinen,bulk_extractor,Disk görüntüsünde desen ve sır çıkarımı,https://github.com/simsong/bulk_extractor
+bilinen,Cain & Abel,Windows'ta eski parola kurtarma/dump aracı,https://web.archive.org/web/2020/https://www.oxid.it/cain.html
+bilinen,Cellebrite,Ticari mobil adli çıkarım,https://cellebrite.com/
+bilinen,Certify,AD CS ESC keşfi (.NET),https://github.com/GhostPack/Certify
+bilinen,ChipWhisperer,Yan kanal ve glitch donanımı,https://www.newae.com/chipwhisperer
+bilinen,chntpw,Windows SAM parolasını sıfırlar/düzenler,https://pogostick.net/~pnh/ntpasswd/
+bilinen,CloudMapper,AWS varlık ve ağ haritalama,https://github.com/duo-labs/cloudmapper
+bilinen,CloudSplaining,AWS IAM politika risk analizi,https://github.com/salesforce/CloudSplaining
+bilinen,cowpatty,WPA-PSK sözlük saldırısı (eski),https://github.com/joswr1ght/cowpatty
+bilinen,CrackMapExec,AD/SMB toplu işlem aracı (arşiv),https://github.com/byt3bl33d3r/CrackMapExec
+bilinen,CrackQ,Kuyruk tabanlı hashcat yönetimi,https://github.com/f0cker/crackq
+bilinen,CrackStation,Çevrimiçi hash arama servisi,https://crackstation.net/
+bilinen,crowbar,RDP/SSH/VNC çevrimiçi deneme,https://github.com/galkan/crowbar
+bilinen,dashlane2john,Dashlane kasa hash'ini çıkarır (John),https://github.com/openwall/john/blob/bleeding-jumbo/run/dashlane2john.py
+bilinen,detect-secrets,Kod tabanında sır taraması,https://github.com/Yelp/detect-secrets
+bilinen,DonPAPI,DPAPI sırlarını uzaktan toplar,https://github.com/login-securite/DonPAPI
+bilinen,droopescan,CMS (Drupal/SilverStripe) taraması,https://github.com/droope/droopescan
+bilinen,Elcomsoft,Ticari parola/disk kurtarma ürünleri,https://www.elcomsoft.com/
+bilinen,enum4linux-ng,SMB/NetBIOS numaralandırma,https://github.com/cddmp/enum4linux-ng
+bilinen,Evil-WinRM,WinRM üzerinden uzak oturum,https://github.com/Hackplayers/evil-winrm
+bilinen,ewfacquire,E01 adli disk görüntüsü alır,https://github.com/libyal/libewf
+bilinen,feroxbuster,Hızlı içerik keşfi,https://github.com/epi052/feroxbuster
+bilinen,ForgeCert,Sertifika sahteleme (.NET),https://github.com/GhostPack/ForgeCert
+bilinen,FTK Imager,Ticari adli görüntüleme/inceleme,https://www.exterro.com/
+bilinen,gMSADumper,gMSA parola hash'lerini okur,https://github.com/micahvandeusen/gMSADumper
+bilinen,Go365,Microsoft 365 kullanıcı ve spraying,https://github.com/optiv/Go365
+bilinen,hashes.com,Çevrimiçi hash kırma servisi,https://hashes.com/en/decrypt/hash
+bilinen,Hashview,Web arayüzlü kırma yönetimi,https://github.com/hashview/hashview
+bilinen,hash_extender,Hash length-extension saldırısı,https://github.com/iagox86/hash_extender
+bilinen,Hindsight,Chrome tarayıcı adli analizi,https://github.com/obsidianforensics/hindsight
+bilinen,Inveigh,Windows'ta LLMNR/NBNS zehirleme,https://github.com/Kevin-Robertson/Inveigh
+bilinen,jadx,DEX/APK kaynak kodu çözümleme,https://github.com/skylot/jadx
+bilinen,Johnny,John the Ripper için grafik arayüz,https://openwall.info/wiki/john/johnny
+bilinen,JoomScan,Joomla zafiyet taraması,https://github.com/OWASP/joomscan
+bilinen,jwt-cracker,JWT HS256 sırrı için sözlük denemesi,https://github.com/lmammino/jwt-cracker
+bilinen,Kekeo,Kerberos istismar aracı,https://github.com/gentilkiwi/kekeo
+bilinen,King Phisher,Kimlik avı kampanya sunucusu,https://github.com/securestate/king-phisher
+bilinen,kube-hunter,Kubernetes saldırı yüzeyi taraması,https://github.com/aquasecurity/kube-hunter
+bilinen,kwprocessor,Klavye yürüyüşü tabanlı aday üretimi,https://github.com/hashcat/kwprocessor
+bilinen,LaZagne,Uç noktada kayıtlı parolaları toplar,https://github.com/AlessandroZ/LaZagne
+bilinen,ldapdomaindump,LDAP üzerinden AD dökümü,https://github.com/dirkjanm/ldapdomaindump
+bilinen,ldapsearch,LDAP sorguları,https://www.openldap.org/software/download/
+bilinen,libreswan,IPsec/IKEv2 uygulaması,https://libreswan.org/
+bilinen,Magnet AXIOM,Ticari mobil/bilgisayar adli analiz,https://www.magnetforensics.com/products/magnet-axiom/
+bilinen,Magnet DumpIt,Windows bellek görüntüsü alır,https://www.magnetforensics.com/resources/magnet-dumpit-for-windows/
+bilinen,maigret,Kullanıcı adından geniş OSINT profili,https://github.com/soxoj/maigret
+bilinen,MemProcFS,Bellek görüntüsünü dosya sistemi gibi bağlar,https://github.com/ufrisk/MemProcFS
+bilinen,MFASweep,MFA zorunluluğunu servis bazında test eder,https://github.com/dafthack/MFASweep
+bilinen,MSOLSpray,Entra/Office 365 parola püskürtme,https://github.com/dafthack/MSOLSpray
+bilinen,NoSQLMap,NoSQL enjeksiyonu testi,https://github.com/codingo/NoSQLMap
+bilinen,o365spray,Microsoft 365 kullanıcı doğrulama/spraying,https://github.com/0xZDH/o365spray
+bilinen,objection,Mobil uygulamada Frida tabanlı test,https://github.com/sensepost/objection
+bilinen,onesixtyone,SNMP community taraması,https://www.kali.org/tools/onesixtyone/
+bilinen,OnlineHashCrack,Ücretli çevrimiçi kırma servisi,https://www.onlinehashcrack.com/
+bilinen,openssl2john,OpenSSL şifreli dosya hash'ini çıkarır,https://github.com/openwall/john/blob/bleeding-jumbo/run/openssl2john.py
+bilinen,ophcrack,Rainbow tablo ile LM/NTLM kırma,https://ophcrack.sourceforge.io/
+bilinen,PassTheCert,Sertifika ile LDAP/SMB kimlik doğrulama,https://github.com/AlmondOffSec/PassTheCert
+bilinen,Passware Kit,Ticari dosya/disk parola kurtarma,https://www.passware.com/
+bilinen,peirates,Kubernetes'te yetki yükseltme,https://github.com/inguardians/peirates
+bilinen,PMapper,AWS IAM yetki grafiği,https://github.com/nccgroup/PMapper
+bilinen,PowerView,AD keşif betiği (PowerSploit),https://github.com/PowerShellMafia/PowerSploit
+bilinen,pwdump,Windows SAM hash dump (eski),https://sourceforge.net/projects/fgdump/
+bilinen,pyrit,WPA-PSK GPU kırma (eski),https://github.com/JPaulMora/Pyrit
+bilinen,RainbowCrack,Rainbow tablo üretimi ve kırma,https://www.kali.org/tools/rainbowcrack/
+bilinen,rdesktop,Klasik RDP istemcisi,https://github.com/rdesktop/rdesktop
+bilinen,RDPassSpray,RDP parola püskürtme,https://github.com/xFreed0m/RDPassSpray
+bilinen,Rekall,Bellek adli analiz çerçevesi,https://github.com/google/rekall
+bilinen,Ruler,Exchange/MAPI üzerinden kural ve form istismarı,https://github.com/sensepost/ruler
+bilinen,samdump2,Windows SAM'den hash çıkarır,https://sourceforge.net/projects/ophcrack/files/samdump2/
+bilinen,ScoutSuite,Çoklu bulut güvenlik denetimi,https://github.com/nccgroup/ScoutSuite
+bilinen,Seatbelt,Windows güvenlik yapılandırma keşfi,https://github.com/GhostPack/Seatbelt
+bilinen,SecLists,Kırma ve fuzzing için kelime listeleri,https://github.com/danielmiessler/SecLists
+bilinen,SecretFinder,JS dosyalarında sır/API anahtarı arar,https://github.com/m4ll0k/SecretFinder
+bilinen,SessionGopher,Kayıtlı oturum ve parola artefaktlarını bulur,https://github.com/Arvanaghi/SessionGopher
+bilinen,ShadowCoerce,Kimlik doğrulama zorlama (shadow copy),https://github.com/ShutdownRepo/ShadowCoerce
+bilinen,shhgit,Git geçmişinde sır taraması,https://github.com/eth0izzle/shhgit
+bilinen,signal2john,Signal masaüstü yerel veritabanı hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+bilinen,snmpcheck,SNMP bilgi toplama,https://www.nothink.org/codes/snmpcheck/
+bilinen,snmpwalk,SNMP MIB yürüyüşü,https://www.net-snmp.org/
+bilinen,SprayingToolkit,OWA/Lync/ADFS parola püskürtme,https://github.com/byt3bl33d3r/SprayingToolkit
+bilinen,SSH-Audit,SSH sunucu yapılandırma denetimi,https://github.com/jtesta/ssh-audit
+bilinen,stegseek,Steghide parolasını hızlıca kırar,https://github.com/RickdeJager/stegseek
+bilinen,TeamFiltration,Entra ID kullanıcı keşfi ve token toplama,https://github.com/Flangvik/TeamFiltration
+bilinen,telegram2john,Telegram masaüstü yerel veritabanı hash'ini çıkarır,https://github.com/openwall/john/tree/bleeding-jumbo/run
+bilinen,TREVORspray,Dağıtık Microsoft parola püskürtme,https://github.com/blacklanternsecurity/TREVORspray
+bilinen,truecrack,TrueCrypt parola kırma (GPU),https://github.com/lvaccaro/truecrack
+bilinen,weakpass,Büyük sızdırılmış parola listeleri,https://weakpass.com/
+bilinen,wfuzz,Web fuzzing,https://github.com/xmendez/wfuzz
+bilinen,WinPmem,Windows bellek görüntüsü alır,https://github.com/Velocidex/WinPmem
+bilinen,WPScan,WordPress zafiyet ve kullanıcı taraması,https://github.com/wpscanteam/wpscan
+bilinen,Xmount,Disk görüntüsünü sanal disk olarak bağlar,https://www.kali.org/tools/xmount/
